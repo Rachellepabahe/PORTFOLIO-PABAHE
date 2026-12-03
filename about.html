@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="logo">MY PORTFOLIO.</a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation"
+        aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="portfolio.html">Portfolio</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h1>About <span>Me.</span></h1> 
+    </section>
+
+    <section class="about-layout section-padding">
+       <div class="hero-image">
+    <img src="images/rachelle.png" alt="My profile photo">
+    </div>
+        <div class="about-content">
+            
+            <h2>I'm Rachelle.</h2>
+
+            <p>
+                I am a student who enjoys learning new things and improving
+                my skills. As an IT student, I continue to explore new ideas
+                and gain knowledge through different activities.
+            </p>
+
+            <p>
+              I created this porfolio to keep and showcase my scho0l activities,
+              projects, and outputs. It servees as a collection of my work and a
+              reminder of my learning journey and progress.
+            </p>
+            <p>
+               <em> "If my code looks confusing, imagine my brain without coffee".</em>
+            </p>
+
+            <div class="personal-info">
+                <p><strong>Name:</strong> Rachelle Ann T. Pabahe</p>
+                <p><strong>Location:</strong> Poblacion Sumilao Bukidnon</p>
+                <p><strong>Email:</strong>rachelleannpabahe24@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills section-padding">
+        <p class="eyebrow">MY CAPABILITIES </p>
+        <h2>Skills & Interests.</h2>
+
+        <div class="skills-grid">
+            <div class="skill-item">
+                <span>01</span>
+                <h3>Creativity</h3>
+                <p>Developing new ideas and creative concepts.</p>
+            </div>
+
+            <div class="skill-item">
+                <span>02</span>
+                <h3>Communication</h3>
+                <p>Sharing ideas and working with others.</p>
+            </div>
+
+            <div class="skill-item">
+                <span>03</span>
+                <h3>Problem Solving</h3>
+                <p>Finding solutions and learning from challenges.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="education section-padding">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>Education.</h2>
+                <h3>Institute for Computer Studies</h3>
+                <p>Northern Bukidnon State College</p>
+                <p>Learning, exploring, and developing new skills.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<section class="map-section">
+    <h2>My Location</h2>
+    <p>Explore the map below.</p>
+
+    <div class="map-container">
+        <form class="map-search" id="mapSearchForm" role="search">
+            <label for="mapSearchInput">Search places</label>
+            <div class="map-search-controls">
+                <input
+                    id="mapSearchInput"
+                    type="search"
+                    placeholder="Type a place name..."
+                    autocomplete="off"
+                    aria-controls="mapSearchSuggestions"
+                    aria-autocomplete="list">
+                <button type="submit">Search</button>
+            </div>
+            <ul id="mapSearchSuggestions" class="map-search-suggestions" role="listbox" aria-label="Place suggestions" hidden></ul>
+            <p id="mapSearchStatus" class="map-search-status" role="status" aria-live="polite"></p>
+        </form>
+        <div id="map" role="application" aria-label="Interactive map of Manolo Fortich, Bukidnon"></div>
+    </div>
+</section>
+
+<footer>
+    <p>© <span class="year"></span> Rachelle Pabahe</p>
+    <p>MY PORTFOLIO.</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
