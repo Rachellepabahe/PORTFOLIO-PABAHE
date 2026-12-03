@@ -303,78 +303,75 @@ const activities = [
         title: "Activity 1",
         description: "A simple webpage introducing my personal portfolio using HTML.",
         link: "https://rachellepabahe.github.io/activity1/",
-        image: "images/activity1.png"
+        image: "images/Activity1.png"
     },
     {
         title: "Activity 2",
-        description: "A webpage showing my favorite fruits and bucket list using ordered and unordered HTML lists..",
+        description: "A webpage showing my favorite fruits and bucket list using ordered and unordered HTML lists.",
         link: "https://rachellepabahe.github.io/activity1/Activity2.html",
-        image: "images/activity2.png"
-
+        image: "images/Activity2.png"
     },
     {
         title: "Activity 3",
         description: "A webpage displaying six images in an organized HTML table.",
         link: "https://rachellepabahe.github.io/activity1/Activity3.html",
-        image: "images/activity3.png"
+        image: "images/Activity3.png"
     },
     {
         title: "Activity 4",
-        description: "A simple website with navigation links, an iframe, and separate Home, About, Products, and Contact pages using external CSS.",
+        description: "A simple website with navigation links and separate pages using external CSS.",
         link: "https://rachellepabahe.github.io/activity1/Activity4/index.html",
-        image: "images/activity4.png"
+        image: "images/Activity4.png"
     },
     {
         title: "Activity 5",
-        description: "A simple webpage demonstrating a JavaScript alert box triggered by a button click.",
+        description: "A webpage demonstrating a JavaScript alert box triggered by a button click.",
         link: "https://rachellepabahe.github.io/activity1/Activity5.html",
-        image: "images/activity5.png"
+        image: "images/Activity5.png"
     },
     {
         title: "Activity 6",
-        description: "A webpage demonstrating JavaScript prompts, user input, and displaying messages through button clicks.",
+        description: "A webpage demonstrating JavaScript prompts and user input.",
         link: "https://rachellepabahe.github.io/activity1/Activity6.html",
-        image: "images/activity6.png"
+        image: "images/Activity6.png"
     },
     {
         title: "Activity 7",
-        description: "A webpage that performs basic arithmetic operations using JavaScript, including addition, subtraction, multiplication, division, and remainder.ivity.",
+        description: "A webpage performing basic arithmetic operations using JavaScript.",
         link: "https://rachellepabahe.github.io/activity1/Activity7/Activity7.html",
         image: "images/Activity7.png"
-
     },
     {
         title: "Activity 8",
-        description: "A webpage demonstrating JavaScript For, While, and Do-While loops by repeating user-entered text.",
+        description: "A webpage demonstrating JavaScript For, While, and Do-While loops.",
         link: "https://rachellepabahe.github.io/activity1/activity8/activity8.html",
-        image: "images/activity8.png"
+        image: "images/Activity8.png"
     },
     {
         title: "Activity 9",
-        description: "A webpage that generates and displays random numbers from 1 to 100 using JavaScript.",
+        description: "A webpage that generates random numbers from 1 to 100 using JavaScript.",
         link: "https://rachellepabahe.github.io/activity1/activity9/activity9.html",
-        image: "images/activity9.png"
+        image: "images/Activity9.png"
     },
     {
         title: "Activity 10",
-        description: "A webpage demonstrating JavaScript mouse events: onmousemove, onmouseenter, and onmouseover.",
+        description: "A webpage demonstrating JavaScript mouse events.",
         link: "https://rachellepabahe.github.io/activity1/Activity10/activity10.html",
-        image: "images/activity10.png"
+        image: "images/Activity10.png"
     },
     {
         title: "Activity 11",
-        description: "A webpage that randomly selects a name from a user-provided list using JavaScript arrays.",
+        description: "A webpage that randomly selects a name from a user-provided list.",
         link: "https://rachellepabahe.github.io/activity1/Activity11/activity11.html",
-        image: "images/activity11.png"
+        image: "images/Activity11.png"
     },
     {
         title: "Activity 12",
-        description: "A webpage that fetches and displays user information from an API, including names, emails, and cities.",
+        description: "A webpage that fetches and displays user information from an API.",
         link: "https://rachellepabahe.github.io/even-driven/",
-        image: "images/activity12.png"
+        image: "images/Activity12.png"
     }
 ];
-
 const activityGrid = document.getElementById("activityGrid");
 
 
